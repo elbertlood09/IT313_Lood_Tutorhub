@@ -444,7 +444,7 @@ export function ProfileScreen() {
             <InfoRow
               label="Bio"
               value={
-                profile !== undefined && profile.bio.length > 0 ? profile.bio : 'No bio yet'
+                profile !== undefined && (profile.bio ?? '').length > 0 ? profile.bio : 'No bio yet'
               }
               last
             />

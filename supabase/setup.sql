@@ -1,3 +1,4 @@
+
 -- TutorHub complete Supabase setup for project mzwcjvecnvqyhowuljgx
 -- Paste this entire file into that project's SQL Editor and click Run.
 -- Safe to rerun for this app's fresh-project schema.

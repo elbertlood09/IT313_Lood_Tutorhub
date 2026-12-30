@@ -33,7 +33,7 @@ async function ensureAndroidChannel(): Promise<void> {
     // Expo SDK 58 exports this enum, though the lint namespace resolver misses it.
     // eslint-disable-next-line import/namespace
     importance: Notifications.AndroidImportance.DEFAULT,
-    lightColor: '#3B1F4A',
+    lightColor: '#376B45',
   });
 }
 

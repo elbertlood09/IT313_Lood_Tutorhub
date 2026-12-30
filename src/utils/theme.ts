@@ -1,22 +1,22 @@
 import { Platform, type ViewStyle } from 'react-native';
 
 export const colors = {
-  navy: '#3B1F4A',
-  navyDeep: '#291432',
-  navySoft: '#6B3FA0',
-  primary: '#C45245',
-  accent: '#EEE7F7',
-  background: '#F7F4F8',
+  navy: '#376B45',
+  navyDeep: '#254A30',
+  navySoft: '#78A97B',
+  primary: '#6FA873',
+  accent: '#E5F2E4',
+  background: '#F4F8F2',
   surface: '#FFFFFF',
-  border: '#E7DFEB',
-  text: '#241A2B',
-  textMuted: '#716678',
+  border: '#DCE8D9',
+  text: '#1D2B20',
+  textMuted: '#667568',
   textOnNavy: '#FFFFFF',
-  textOnNavyMuted: '#D8CBE2',
+  textOnNavyMuted: '#D6E8D6',
   success: '#0F766E',
   successSoft: '#D8F1E9',
   danger: '#B91C1C',
-  field: '#FCFAFD',
+  field: '#FBFDF9',
 } as const;
 
 export const spacing = {

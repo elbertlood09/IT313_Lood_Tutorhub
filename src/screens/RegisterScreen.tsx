@@ -197,7 +197,7 @@ export function RegisterScreen({ navigation }: RegisterScreenProps) {
                 setConfirmPassword(value);
                 clearError('confirmPassword');
               }}
-              placeholder="uype the password again"
+              placeholder="Type the password again"
               autoCapitalize="none"
               secureTextEntry={!showPassword}
               error={errors.confirmPassword}
