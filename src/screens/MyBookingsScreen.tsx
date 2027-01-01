@@ -35,7 +35,8 @@ export function MyBookingsScreen() {
   const confirmed = bookings.filter((booking) => booking.status === 'confirmed');
 
   const findSession = useCallback(
-    (sessionId: number) => sessions.find((session) => session.id === sessionId),
+    (sessionId: number | null) =>
+      sessionId === null ? undefined : sessions.find((session) => session.id === sessionId),
     [sessions],
   );
 
@@ -90,9 +91,12 @@ export function MyBookingsScreen() {
             return (
               <Pressable
                 accessibilityRole="button"
-                onPress={() =>
-                  navigation.navigate('SessionDetails', { sessionId: item.sessionId })
-                }
+                disabled={session === undefined}
+                onPress={() => {
+                  if (session !== undefined) {
+                    navigation.navigate('SessionDetails', { sessionId: session.id });
+                  }
+                }}
                 style={({ pressed }) => [
                   styles.card,
                   cardShadow,
@@ -107,7 +111,7 @@ export function MyBookingsScreen() {
                     color={cancelled ? colors.danger : colors.success}
                   />
                   <Text style={styles.subject} numberOfLines={1}>
-                    {session?.subject ?? 'Tutoring session'}
+                    {session?.subject ?? 'Previous tutoring session'}
                   </Text>
                   {cancelled ? (
                     <View style={styles.cancelledBadge}>

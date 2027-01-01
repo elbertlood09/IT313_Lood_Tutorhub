@@ -45,7 +45,8 @@ export type BookingStatus = 'confirmed' | 'cancelled';
 
 export type Booking = {
   id: string;
-  sessionId: number;
+  /** Null when this is a preserved booking from the old UUID session schema. */
+  sessionId: number | null;
   studentId: string;
   topic: string;
   /** ISO timestamp of when the booking was made. */

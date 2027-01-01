@@ -91,7 +91,8 @@ export type BookingStatusRow = 'confirmed' | 'cancelled';
 export type BookingRow = {
   id: string;
   user_id: string;
-  session_id: number;
+  // Null only for legacy rows whose old session UUID is kept separately.
+  session_id: number | null;
   student_id: string;
   topic: string;
   status: BookingStatusRow;
